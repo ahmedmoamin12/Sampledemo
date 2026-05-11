@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>منصة الفيزياء التعليمية</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Cairo',sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#0f172a,#1d4ed8,#2563eb);
+      color:white;
+      min-height:100vh;
+    }
+
+    header{
+      text-align:center;
+      padding:60px 20px;
+    }
+
+    header h1{
+      font-size:60px;
+      color:#facc15;
+      margin-bottom:15px;
+    }
+
+    header p{
+      font-size:24px;
+      color:#e2e8f0;
+    }
+
+    .container{
+      width:90%;
+      max-width:1300px;
+      margin:auto;
+      padding-bottom:50px;
+    }
+
+    /* بيانات المدرس */
+
+    .teacher-box{
+      background:white;
+      color:#111827;
+      border-radius:25px;
+      padding:35px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      margin-bottom:40px;
+      box-shadow:0 10px 35px rgba(0,0,0,0.3);
+    }
+
+    .teacher-info h2{
+      font-size:42px;
+      color:#2563eb;
+      margin-bottom:15px;
+    }
+
+    .teacher-info p{
+      font-size:20px;
+      margin-bottom:10px;
+    }
+
+    .whatsapp-btn{
+      display:inline-block;
+      margin-top:15px;
+      background:#25D366;
+      color:white;
+      text-decoration:none;
+      padding:15px 28px;
+      border-radius:14px;
+      font-size:20px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .whatsapp-btn:hover{
+      transform:scale(1.05);
+      background:#1ebe5d;
+    }
+
+    /* العناوين */
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin:50px 0 30px;
+      color:#facc15;
+    }
+
+    /* الكروت */
+
+    .topics{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .topic-card{
+      background:white;
+      color:#111827;
+      border-radius:22px;
+      padding:30px;
+      box-shadow:0 8px 30px rgba(0,0,0,0.25);
+      transition:0.3s;
+    }
+
+    .topic-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .topic-card h3{
+      color:#2563eb;
+      margin-bottom:18px;
+      font-size:30px;
+    }
+
+    .topic-card p{
+      line-height:2;
+      font-size:18px;
+      color:#374151;
+      margin-bottom:18px;
+    }
+
+    .lesson-list{
+      margin-top:15px;
+    }
+
+    .lesson-list li{
+      margin-bottom:10px;
+      font-size:17px;
+      color:#111827;
+    }
+
+    .study-btn{
+      display:inline-block;
+      margin-top:20px;
+      background:#2563eb;
+      color:white;
+      text-decoration:none;
+      padding:12px 22px;
+      border-radius:12px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .study-btn:hover{
+      background:#1d4ed8;
+    }
+
+    footer{
+      text-align:center;
+      padding:35px;
+      margin-top:50px;
+      color:#e2e8f0;
+      font-size:18px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- الهيدر -->
+
+  <header>
+
+    <h1>
+      منصة الفيزياء التعليمية
+    </h1>
+
+    <p>
+      تعلم الفيزياء بطريقة سهلة ومنظمة مع شرح مبسط وأمثلة متنوعة
+    </p>
+
+  </header>
+
+  <div class="container">
+
+    <!-- بيانات المدرس -->
+
+    <div class="teacher-box">
+
+      <div class="teacher-info">
+
+        <h2>
+          أ / أحمد عبدالحميد
+        </h2>
+
+        <p>
+          مدرس الفيزياء للمرحلة الثانوية
+        </p>
+
+        <p>
+          📞 01124812905
+        </p>
+
+        <p>
+          شرح مبسط - تدريبات - مراجعات نهائية - حل امتحانات
+        </p>
+
+        <a
+          class="whatsapp-btn"
+          href="https://wa.me/201124812905"
+          target="_blank"
+        >
+          تواصل واتساب
+        </a>
+
+      </div>
+
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+        width="230"
+        alt="Teacher"
+      >
+
+    </div>
+
+    <!-- عنوان القسم -->
+
+    <h2 class="section-title">
+      شرح أبواب الفيزياء
+    </h2>
+
+    <!-- الكروت -->
+
+    <div class="topics">
+
+      <!-- الباب الأول -->
+
+      <div class="topic-card">
+
+        <h3>
+          الباب الأول : الحركة الخطية
+        </h3>
+
+        <p>
+          ستتعلم في هذا الباب أساسيات الحركة والسرعة والعجلة
+          وكيفية تحليل حركة الأجسام باستخدام القوانين الفيزيائية.
+        </p>
+
+        <ul class="lesson-list">
+          <li>✔ مفهوم السرعة والعجلة</li>
+          <li>✔ الحركة المنتظمة</li>
+          <li>✔ معادلات الحركة</li>
+          <li>✔ حل مسائل متنوعة</li>
+        </ul>
+
+        <a class="study-btn" href="#">
+          ابدأ التعلم
+        </a>
+
+      </div>
+
+      <!-- الباب الثاني -->
+
+      <div class="topic-card">
+
+        <h3>
+          الباب الثاني : الميكانيكا
+        </h3>
+
+        <p>
+          شرح قوانين نيوتن والقوى المختلفة مع تدريبات
+          تساعدك على فهم الحركة بشكل عملي وسهل.
+        </p>
+
+        <ul class="lesson-list">
+          <li>✔ قوانين نيوتن</li>
+          <li>✔ الاحتكاك والقوى</li>
+          <li>✔ الشغل والطاقة</li>
+          <li>✔ حفظ الطاقة</li>
+        </ul>
+
+        <a class="study-btn" href="#">
+          ابدأ التعلم
+        </a>
+
+      </div>
+
+      <!-- الباب الثالث -->
+
+      <div class="topic-card">
+
+        <h3>
+          الباب الثالث : الكهربية
+        </h3>
+
+        <p>
+          تعلم أساسيات التيار الكهربي والدائرة الكهربية
+          وكيفية استخدام القوانين لحل المسائل بسهولة.
+        </p>
+
+        <ul class="lesson-list">
+          <li>✔ شدة التيار الكهربي</li>
+          <li>✔ قانون أوم</li>
+          <li>✔ المقاومة الكهربية</li>
+          <li>✔ الدوائر الكهربية</li>
+        </ul>
+
+        <a class="study-btn" href="#">
+          ابدأ التعلم
+        </a>
+
+      </div>
+
+      <!-- الباب الرابع -->
+
+      <div class="topic-card">
+
+        <h3>
+          الباب الرابع : الفيزياء الحديثة
+        </h3>
+
+        <p>
+          فهم النظريات الحديثة مثل الذرة والطاقة النووية
+          بأسلوب مبسط يناسب جميع الطلاب.
+        </p>
+
+        <ul class="lesson-list">
+          <li>✔ تركيب الذرة</li>
+          <li>✔ النشاط الإشعاعي</li>
+          <li>✔ الطاقة النووية</li>
+          <li>✔ تطبيقات حديثة</li>
+        </ul>
+
+        <a class="study-btn" href="#">
+          ابدأ التعلم
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- الفوتر -->
+
+  <footer>
+    جميع الحقوق محفوظة © منصة الفيزياء التعليمية 2026
+  </footer>
+
+</body>
+        </html>
